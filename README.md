@@ -10,5 +10,6 @@
   - first master writes date to the actual table, writes the event to the binary log
   - dump thread (on master) watches the binary log, when an new event has come, it immediately pushes it to the connected replica
   - slave IO thread (on replica) receives the push and updates it to the relay log (local file) - Slave_IO_Running=yes
-  - slave sql thread (on replica) as soon as it sees the update in the relay log written by the IO thread, it runs the sql command locally on port 3307
+  - slave sql thread (on replica) as soon as it sees the update in the relay log written by the IO thread, it runs the sql command
+    locally on port 3307 - Slave_SQL_Running=yes
  
